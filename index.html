@@ -11,7 +11,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
+<body data-page="accueil">
 
   <!-- Barre supérieure -->
   <div class="topbar">
@@ -33,7 +33,7 @@
   <!-- En-tête -->
   <header class="header">
     <div class="container header__inner">
-      <a class="brand" href="#">
+      <a class="brand" href="index.html">
         <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
           <rect width="44" height="44" rx="9" fill="#e11d2e"/>
           <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
@@ -47,7 +47,7 @@
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
           18
         </span>
-        <a href="#" class="live-badge"><span class="dot"></span>DIRECT</a>
+        <a href="tv.html" class="live-badge"><span class="dot"></span>DIRECT</a>
         <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
           <span></span><span></span><span></span>
         </button>
@@ -59,14 +59,14 @@
   <nav class="nav" id="nav">
     <div class="container">
       <ul>
-        <li><a href="#" class="active">ACCUEIL</a></li>
+        <li><a href="index.html" class="active">ACCUEIL</a></li>
         <li><a href="#une">À LA UNE</a></li>
-        <li><a href="#">4TV</a></li>
-        <li><a href="#">4RADIOFM</a></li>
-        <li><a href="#">4PRESSE</a></li>
-        <li><a href="#">ÉCONOMIE</a></li>
-        <li><a href="#">CULTURE</a></li>
-        <li><a href="#">SPORT</a></li>
+        <li><a href="tv.html">4TV</a></li>
+        <li><a href="radio.html">4RADIOFM</a></li>
+        <li><a href="presse.html">4PRESSE</a></li>
+        <li><a href="presse.html?cat=eco">ÉCONOMIE</a></li>
+        <li><a href="presse.html?cat=cul">CULTURE</a></li>
+        <li><a href="presse.html?cat=spo">SPORT</a></li>
       </ul>
     </div>
   </nav>
@@ -101,15 +101,15 @@
       <h1>L'INFORMATION D'ICI, <span class="red">VUE POUR LE MONDE.</span></h1>
       <p class="hero__text">4MEDIA GROUPE réunit trois médias numériques — 4TV, 4RADIOFM et 4Presse — nés à Cotonou et tournés vers l'Afrique et le monde. Info, économie, culture, sport&nbsp;: suivez l'actualité en direct, 24h/24 et 7j/7.</p>
       <div class="hero__actions">
-        <a href="#" class="btn btn--red">
+        <a href="tv.html" class="btn btn--red">
           <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
           REGARDER 4TV
         </a>
-        <a href="#" class="btn btn--dark">
+        <a href="radio.html" class="btn btn--dark">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="2"/><path d="M16.24 7.76a6 6 0 0 1 0 8.49M7.76 16.24a6 6 0 0 1 0-8.49M19.07 4.93a10 10 0 0 1 0 14.14M4.93 19.07a10 10 0 0 1 0-14.14"/></svg>
           ÉCOUTER 4RADIOFM
         </a>
-        <a href="#" class="btn btn--white">
+        <a href="presse.html" class="btn btn--white">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16v16H4z"/><path d="M8 8h8M8 12h8M8 16h5"/></svg>
           LIRE 4PRESSE
         </a>
@@ -123,6 +123,45 @@
     </div>
   </section>
 
+  <!-- Nos chaînes -->
+  <section class="section section--soft" id="chaines">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>NOS CHAÎNES</strong></p>
+          <h2>UN GROUPE, TROIS MÉDIAS</h2>
+          <p class="section__sub">Télévision, radio et presse numérique&nbsp;: choisissez votre façon de suivre l'actualité.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <a class="chan-card" href="tv.html">
+          <div class="chan-card__thumb thumb--tv">4TV</div>
+          <div class="chan-card__body">
+            <h3>4TV</h3>
+            <p>La chaîne d'information en continu&nbsp;: journaux télévisés, grands débats et magazines, 24h/24.</p>
+            <span class="chan-card__link">REGARDER &rarr;</span>
+          </div>
+        </a>
+        <a class="chan-card" href="radio.html">
+          <div class="chan-card__thumb thumb--rad">4RADIOFM</div>
+          <div class="chan-card__body">
+            <h3>4RADIOFM</h3>
+            <p>La radio du quotidien&nbsp;: direct musical, émissions d'actualité, podcasts et participation à l'antenne.</p>
+            <span class="chan-card__link">ÉCOUTER &rarr;</span>
+          </div>
+        </a>
+        <a class="chan-card" href="presse.html">
+          <div class="chan-card__thumb thumb--pre">4Presse</div>
+          <div class="chan-card__body">
+            <h3>4Presse</h3>
+            <p>Le journal numérique&nbsp;: articles, analyses et reportages sur le Bénin, l'Afrique et le monde.</p>
+            <span class="chan-card__link">LIRE &rarr;</span>
+          </div>
+        </a>
+      </div>
+    </div>
+  </section>
+
   <!-- À la une -->
   <main class="main" id="une">
     <div class="container">
@@ -132,7 +171,7 @@
           <h2>À LA UNE</h2>
           <p class="main__sub">Les informations qui font l'actualité aujourd'hui</p>
         </div>
-        <a href="#" class="btn-outline">TOUT VOIR &rarr;</a>
+        <a href="presse.html" class="btn-outline">TOUT VOIR &rarr;</a>
       </div>
 
       <article class="featured">
@@ -143,7 +182,7 @@
           </div>
           <h3>LE PORT DE COTONOU ACCÉLÈRE SA MODERNISATION POUR CAPTER LES FLUX RÉGIONAUX</h3>
           <p>Dragage du chenal, nouveau terminal à conteneurs et numérisation des procédures&nbsp;: la principale infrastructure portuaire béninoise se prépare à rivaliser avec les grands ports du Golfe de Guinée.</p>
-          <a href="#" class="readmore">Lire l'article &rarr;</a>
+          <a href="presse.html" class="readmore">Lire l'article &rarr;</a>
         </div>
       </article>
 
@@ -181,7 +220,7 @@
     <div class="container">
       <div class="footer__grid">
         <div>
-          <a class="brand brand--footer" href="#">
+          <a class="brand brand--footer" href="index.html">
             <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
               <rect width="44" height="44" rx="9" fill="#e11d2e"/>
               <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
@@ -195,26 +234,26 @@
         <div>
           <h5>NOS MÉDIAS</h5>
           <ul>
-            <li><b>4TV</b> — La chaîne d'info en continu</li>
-            <li><b>4RADIOFM</b> — Le direct radio 24h/24</li>
-            <li><b>4Presse</b> — Le journal numérique</li>
+            <li><a href="tv.html"><b>4TV</b> — La chaîne d'info en continu</a></li>
+            <li><a href="radio.html"><b>4RADIOFM</b> — Le direct radio 24h/24</a></li>
+            <li><a href="presse.html"><b>4Presse</b> — Le journal numérique</a></li>
           </ul>
         </div>
         <div>
           <h5>RUBRIQUES</h5>
           <ul>
-            <li><a href="#">Économie</a></li>
-            <li><a href="#">Entrepreneuriat</a></li>
-            <li><a href="#">Culture</a></li>
-            <li><a href="#">Sport</a></li>
+            <li><a href="presse.html?cat=eco">Économie</a></li>
+            <li><a href="presse.html?cat=ent">Entrepreneuriat</a></li>
+            <li><a href="presse.html?cat=cul">Culture</a></li>
+            <li><a href="presse.html?cat=spo">Sport</a></li>
           </ul>
         </div>
         <div>
           <h5>GROUPE</h5>
           <ul>
-            <li><a href="#">À propos</a></li>
+            <li><a href="#chaines">Nos chaînes</a></li>
             <li><a href="#">Se connecter</a></li>
-            <li><a href="#">Contact</a></li>
+            <li><a href="radio.html#contact">Contact</a></li>
           </ul>
         </div>
       </div>

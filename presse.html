@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4Presse — Le journal numérique — 4MEDIA GROUPE</title>
+  <meta name="description" content="4Presse, le journal numérique de 4MEDIA GROUPE : économie, entrepreneuriat, culture, société, sport et international. L'actualité du Bénin analysée pour l'Afrique et le monde.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23e11d2e'/%3E%3Ctext x='20' y='28' font-family='Arial' font-size='22' font-weight='900' fill='%23ffffff' text-anchor='middle'%3E4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="presse">
+
+  <!-- Barre supérieure -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__slogan">DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      <div class="topbar__right">
+        <div class="lang" role="group" aria-label="Choix de la langue">
+          <button type="button" class="active">FR</button>
+          <button type="button">EN</button>
+        </div>
+        <a href="#" class="btn-connect">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          SE CONNECTER
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+          <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+          <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+          <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+        </svg>
+        <span class="brand__name">4MEDIA GROUPE</span>
+      </a>
+      <div class="header__right">
+        <span class="live-count" title="Spectateurs en direct">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          18
+        </span>
+        <a href="tv.html" class="live-badge"><span class="dot"></span>DIRECT</a>
+        <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="tv.html">4TV</a></li>
+        <li><a href="radio.html">4RADIOFM</a></li>
+        <li><a href="presse.html" class="active">4PRESSE</a></li>
+        <li><a href="presse.html?cat=eco">ÉCONOMIE</a></li>
+        <li><a href="presse.html?cat=cul">CULTURE</a></li>
+        <li><a href="presse.html?cat=spo">SPORT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Bandeau FLASH INFO -->
+  <div class="ticker">
+    <span class="ticker__label">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+      FLASH INFO
+    </span>
+    <div class="ticker__track">
+      <div class="ticker__items">
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+      </div>
+    </div>
+    <span class="ticker__meta"><span id="clock">--:--:--</span>&nbsp;·&nbsp;<span id="date">—</span>&nbsp;·&nbsp;29&nbsp;°C</span>
+  </div>
+
+  <!-- Héros de page -->
+  <section class="page-hero">
+    <div class="container">
+      <div>
+        <p class="kicker"><span class="dash"></span><strong>JOURNAL NUMÉRIQUE</strong> · ANALYSES &amp; REPORTAGES</p>
+        <h1>4PRESSE — <span class="red">L'INFO QUI SE LIT, QUI SE PARTAGE</span></h1>
+        <p>Économie, entrepreneuriat, culture, société, sport et international&nbsp;: nos rédacteurs décryptent l'actualité du Bénin pour l'Afrique et le monde.</p>
+      </div>
+      <div class="chan-chip">4Presse</div>
+    </div>
+  </section>
+
+  <!-- Journal -->
+  <main class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>ÉDITION DU JOUR</strong></p>
+          <h2>TOUS NOS ARTICLES</h2>
+          <p class="section__sub">Filtrez par rubrique ou recherchez un sujet. Cliquez sur un article pour le lire.</p>
+        </div>
+        <span class="press-count" id="pressCount">9 articles</span>
+      </div>
+
+      <!-- Barre d'outils -->
+      <div class="toolbar">
+        <div class="chips" role="group" aria-label="Filtrer par rubrique">
+          <button type="button" class="chip active" data-cat="all">TOUT</button>
+          <button type="button" class="chip" data-cat="eco">ÉCONOMIE</button>
+          <button type="button" class="chip" data-cat="ent">ENTREPRENEURIAT</button>
+          <button type="button" class="chip" data-cat="cul">CULTURE</button>
+          <button type="button" class="chip" data-cat="soc">SOCIÉTÉ</button>
+          <button type="button" class="chip" data-cat="spo">SPORT</button>
+          <button type="button" class="chip" data-cat="int">INTERNATIONAL</button>
+        </div>
+        <div class="search">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="7"/><path d="m21 21-4.3-4.3"/></svg>
+          <input type="search" id="pressSearch" placeholder="Rechercher un sujet…" aria-label="Rechercher un article">
+        </div>
+      </div>
+
+      <!-- Article vedette -->
+      <article class="featured" data-article="port" role="button" tabindex="0" aria-label="Lire l'article vedette">
+        <div class="featured__body">
+          <div class="featured__tags">
+            <span class="badge">ÉCONOMIE</span>
+            <time datetime="2026-11-06">6 novembre 2026</time>
+          </div>
+          <h3>LE PORT DE COTONOU ACCÉLÈRE SA MODERNISATION POUR CAPTER LES FLUX RÉGIONAUX</h3>
+          <p>Dragage du chenal, nouveau terminal à conteneurs et numérisation des procédures&nbsp;: la principale infrastructure portuaire béninoise se prépare à rivaliser avec les grands ports du Golfe de Guinée.</p>
+          <span class="readmore">Lire l'article &rarr;</span>
+        </div>
+      </article>
+
+      <!-- Grille d'articles -->
+      <div class="press-grid" style="margin-top:1.2rem;">
+        <article class="press-card" data-cat="ent" data-article="startups" role="button" tabindex="0">
+          <div class="press-card__thumb g-a">S</div>
+          <div class="press-card__body">
+            <span class="cat">ENTREPRENEURIAT</span>
+            <h3>Start-ups&nbsp;: la scène tech béninoise attire de nouveaux investisseurs</h3>
+            <p class="excerpt">Fintech, agri-tech et logistique&nbsp;: les jeunes pousses béninoises gagnent en visibilité et captent l'attention d'investisseurs régionaux.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-09">9 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="soc" data-article="avaries" role="button" tabindex="0">
+          <div class="press-card__thumb g-j">S</div>
+          <div class="press-card__body">
+            <span class="cat">SOCIÉTÉ</span>
+            <h3>Santé publique&nbsp;: renforcer la vigilance contre les produits avariés</h3>
+            <p class="excerpt">Contrôles, traçabilité et bons réflexes des consommateurs&nbsp;: les acteurs de la chaîne appelés à plus de rigueur.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-10">10 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="cul" data-article="ganvie" role="button" tabindex="0">
+          <div class="press-card__thumb g-c">G</div>
+          <div class="press-card__body">
+            <span class="cat">CULTURE</span>
+            <h3>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest</h3>
+            <p class="excerpt">Maisons sur pilotis, marchés en pirogue&nbsp;: le village lacustre structure son accueil pour devenir une destination phare.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-08">8 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="spo" data-article="guepards" role="button" tabindex="0">
+          <div class="press-card__thumb g-s">F</div>
+          <div class="press-card__body">
+            <span class="cat">SPORT</span>
+            <h3>Football&nbsp;: les Guépards entament un nouveau cycle de préparation</h3>
+            <p class="excerpt">Renouveau tactique, mélange d'expérience et de relève&nbsp;: les ambitions du staff pour la sélection nationale.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-07">7 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="eco" data-article="digital" role="button" tabindex="0">
+          <div class="press-card__thumb g-e">C</div>
+          <div class="press-card__body">
+            <span class="cat">ÉCONOMIE</span>
+            <h3>Commerce de gros&nbsp;: les acteurs s'organisent pour passer au numérique</h3>
+            <p class="excerpt">Stocks sur téléphone, paiement mobile, commandes en ligne&nbsp;: les grossistes modernisent leur quotidien.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-05">5 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="soc" data-article="zemidjan" role="button" tabindex="0">
+          <div class="press-card__thumb g-i">Z</div>
+          <div class="press-card__body">
+            <span class="cat">SOCIÉTÉ</span>
+            <h3>Mobilité urbaine&nbsp;: les zémidjans au cœur de la vie de Cotonou</h3>
+            <p class="excerpt">Sécurité, immatriculation, motos électriques&nbsp;: le grand chantier du transport populaire se dessine.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-04">4 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="cul" data-article="musique" role="button" tabindex="0">
+          <div class="press-card__thumb g-c">M</div>
+          <div class="press-card__body">
+            <span class="cat">CULTURE</span>
+            <h3>Saison culturelle&nbsp;: la musique béninoise en tournée régionale</h3>
+            <p class="excerpt">Cotonou, Abidjan, Accra, Lagos&nbsp;: les artistes béninois enchaînent les dates et structurent leur industrie.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-03">3 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+
+        <article class="press-card" data-cat="int" data-article="cedeao" role="button" tabindex="0">
+          <div class="press-card__thumb g-i">A</div>
+          <div class="press-card__body">
+            <span class="cat">INTERNATIONAL</span>
+            <h3>Afrique de l'Ouest&nbsp;: vers une accélération de la libre circulation</h3>
+            <p class="excerpt">Carte d'identité communautaire, guichets uniques aux frontières&nbsp;: l'intégration régionale relancée.</p>
+            <div class="press-card__foot">
+              <time datetime="2026-11-02">2 novembre 2026</time>
+              <span class="readmore-sm">LIRE &rarr;</span>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <div class="empty" id="pressEmpty">
+        Aucun article ne correspond à votre recherche.<br>Essayez un autre mot-clé ou une autre rubrique.
+      </div>
+    </div>
+  </main>
+
+  <!-- Newsletter -->
+  <section class="newsletter">
+    <div class="container newsletter__inner">
+      <div>
+        <h3>RECEVEZ L'ÉDITION DU MATIN</h3>
+        <p>Chaque jour, les titres de 4Presse et le programme de 4TV et 4RADIOFM directement dans votre boîte mail.</p>
+      </div>
+      <form data-demo="Merci ! Vous êtes bien inscrit(e) à la newsletter 4MEDIA GROUPE.">
+        <input type="email" placeholder="Votre adresse e-mail" aria-label="Adresse e-mail">
+        <button type="submit">S'ABONNER</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand brand--footer" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+              <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+              <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+              <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+              <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+            </svg>
+            <span class="brand__name">4MEDIA GROUPE</span>
+          </a>
+          <p class="footer__tag">Groupe média web fondé au Bénin&nbsp;: info, économie, culture et sport en continu, 24h/24 et 7j/7.</p>
+        </div>
+        <div>
+          <h5>NOS MÉDIAS</h5>
+          <ul>
+            <li><a href="tv.html"><b>4TV</b> — La chaîne d'info en continu</a></li>
+            <li><a href="radio.html"><b>4RADIOFM</b> — Le direct radio 24h/24</a></li>
+            <li><a href="presse.html"><b>4Presse</b> — Le journal numérique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>RUBRIQUES</h5>
+          <ul>
+            <li><a href="presse.html?cat=eco">Économie</a></li>
+            <li><a href="presse.html?cat=ent">Entrepreneuriat</a></li>
+            <li><a href="presse.html?cat=cul">Culture</a></li>
+            <li><a href="presse.html?cat=spo">Sport</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>GROUPE</h5>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#">Se connecter</a></li>
+            <li><a href="radio.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 4MEDIA GROUPE — Tous droits réservés.</span>
+        <span>DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Modale de lecture d'article -->
+  <div class="modal" id="readerModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close></div>
+    <div class="modal__panel" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+      <div class="modal__bar">
+        <span class="badge" id="modalCat">—</span>
+        <button type="button" class="modal__close" data-close aria-label="Fermer">&times;</button>
+      </div>
+      <div class="modal__body">
+        <p class="modal__meta" id="modalMeta">—</p>
+        <h2 id="modalTitle">—</h2>
+        <div id="modalContent"></div>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
