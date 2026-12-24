@@ -1,0 +1,365 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4TV en direct — 4MEDIA GROUPE</title>
+  <meta name="description" content="4TV, la chaîne d'information en continu de 4MEDIA GROUPE : direct 24h/24, journaux télévisés, débats, magazines économiques et culturels, sport et documentaires.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23e11d2e'/%3E%3Ctext x='20' y='28' font-family='Arial' font-size='22' font-weight='900' fill='%23ffffff' text-anchor='middle'%3E4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="tv">
+
+  <!-- Barre supérieure -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__slogan">DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      <div class="topbar__right">
+        <div class="lang" role="group" aria-label="Choix de la langue">
+          <button type="button" class="active">FR</button>
+          <button type="button">EN</button>
+        </div>
+        <a href="#" class="btn-connect">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          SE CONNECTER
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+          <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+          <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+          <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+        </svg>
+        <span class="brand__name">4MEDIA GROUPE</span>
+      </a>
+      <div class="header__right">
+        <span class="live-count" title="Spectateurs en direct">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          18
+        </span>
+        <a href="tv.html" class="live-badge"><span class="dot"></span>DIRECT</a>
+        <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="tv.html" class="active">4TV</a></li>
+        <li><a href="radio.html">4RADIOFM</a></li>
+        <li><a href="presse.html">4PRESSE</a></li>
+        <li><a href="presse.html?cat=eco">ÉCONOMIE</a></li>
+        <li><a href="presse.html?cat=cul">CULTURE</a></li>
+        <li><a href="presse.html?cat=spo">SPORT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Bandeau FLASH INFO -->
+  <div class="ticker">
+    <span class="ticker__label">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+      FLASH INFO
+    </span>
+    <div class="ticker__track">
+      <div class="ticker__items">
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+      </div>
+    </div>
+    <span class="ticker__meta"><span id="clock">--:--:--</span>&nbsp;·&nbsp;<span id="date">—</span>&nbsp;·&nbsp;29&nbsp;°C</span>
+  </div>
+
+  <!-- Héros de page -->
+  <section class="page-hero">
+    <div class="container">
+      <div>
+        <p class="kicker"><span class="dash"></span><strong>CHAÎNE TV</strong> · INFORMATION EN CONTINU</p>
+        <h1>4TV — <span class="red">LE DIRECT 24H/24</span></h1>
+        <p>Toute l'actualité du Bénin, de l'Afrique et du monde en images&nbsp;: journaux télévisés, grands débats, magazines économiques et culturels, sport et documentaires.</p>
+      </div>
+      <div class="chan-chip">4TV</div>
+    </div>
+  </section>
+
+  <!-- Lecteur direct -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>EN CE MOMENT</strong></p>
+          <h2 id="liveNow">EN DIRECT</h2>
+          <p class="section__sub" id="nextIn">Suivez le direct de 4TV, 24h/24 et 7j/7.</p>
+        </div>
+        <a class="btn-outline" href="#grille">GRILLE DES PROGRAMMES &rarr;</a>
+      </div>
+
+      <div class="player" id="player">
+        <video class="player__video" id="tvVideo" playsinline></video>
+        <div class="player__stage">
+          <div class="player__mark">4</div>
+          <b>4TV</b>
+          <span>DIFFUSION EN CONTINU — COTONOU, BÉNIN</span>
+        </div>
+        <span class="player__live"><span class="dot"></span>DIRECT</span>
+        <span class="player__clock"><span id="playerClock">--:--:--</span> COTONOU</span>
+        <div class="player__controls">
+          <button type="button" class="pbtn pbtn--big" id="tvPlay" aria-label="Lecture du direct">
+            <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+          </button>
+          <span class="player__status" id="tvStatus">DIRECT — DIFFUSION EN CONTINU</span>
+          <span class="player__spacer"></span>
+          <span class="player__count">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span id="tvViewers">— spectateurs</span>
+          </span>
+          <button type="button" class="pbtn" data-q>SD</button>
+          <button type="button" class="pbtn" data-q>HD</button>
+          <button type="button" class="pbtn" data-q>FHD</button>
+          <button type="button" class="pbtn" id="tvFull" aria-label="Plein écran">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M8 3H5a2 2 0 0 0-2 2v3M16 3h3a2 2 0 0 1 2 2v3M8 21H5a2 2 0 0 1-2-2v-3M16 21h3a2 2 0 0 0 2-2v-3"/></svg>
+          </button>
+        </div>
+      </div>
+      <p class="player__note">Le flux direct vidéo sera activé dès la configuration du serveur de diffusion. D'ici là, retrouvez nos émissions en replay ci-dessous et suivez la grille des programmes en temps réel.</p>
+    </div>
+  </section>
+
+  <!-- Grille des programmes -->
+  <section class="section section--soft" id="grille">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>AUJOURD'HUI</strong></p>
+          <h2>GRILLE DES PROGRAMMES</h2>
+          <p class="section__sub">Programmes du jour — heure de Cotonou, mise à jour automatique.</p>
+        </div>
+      </div>
+      <div class="schedule">
+        <div class="sched-row" data-start="06:00" data-end="09:00">
+          <span class="sched-time">06:00 – 09:00</span>
+          <div class="sched-name"><b>Matin Info</b><span>Le journal du réveil&nbsp;: actualité nationale et internationale, météo, agenda de la journée.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="09:00" data-end="10:30">
+          <span class="sched-time">09:00 – 10:30</span>
+          <div class="sched-name"><b>Grand Angle Économie</b><span>Les entreprises, le commerce et les grands chantiers du Bénin décryptés.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="10:30" data-end="12:00">
+          <span class="sched-time">10:30 – 12:00</span>
+          <div class="sched-name"><b>Société &amp; Vous</b><span>Santé, éducation, consommation&nbsp;: le magazine du quotidien.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="12:00" data-end="14:00">
+          <span class="sched-time">12:00 – 14:00</span>
+          <div class="sched-name"><b>Journal de Midi</b><span>Édition de midi&nbsp;: toute l'actualité de la matinée en images.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="14:00" data-end="16:00">
+          <span class="sched-time">14:00 – 16:00</span>
+          <div class="sched-name"><b>Culture &amp; Traditions</b><span>Arts, patrimoine, musique et créativité du Bénin et d'Afrique.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="16:00" data-end="18:00">
+          <span class="sched-time">16:00 – 18:00</span>
+          <div class="sched-name"><b>Sport Direct</b><span>Tout le sport&nbsp;: championnat local, Guépards, canne de combat et disciplines émergentes.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="18:00" data-end="20:00">
+          <span class="sched-time">18:00 – 20:00</span>
+          <div class="sched-name"><b>Le Grand Débat</b><span>Politique et société&nbsp;: invités, analyses et questions des téléspectateurs.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="20:00" data-end="22:00">
+          <span class="sched-time">20:00 – 22:00</span>
+          <div class="sched-name"><b>Journal du Soir</b><span>Édition phare de la soirée&nbsp;: reportages, interviews et résumé du jour.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="22:00" data-end="00:00">
+          <span class="sched-time">22:00 – 00:00</span>
+          <div class="sched-name"><b>Nuit Info</b><span>Débriefing, économie du monde et musique en continu jusqu'à minuit.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Émissions phares -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>NOS RENDEZ-VOUS</strong></p>
+          <h2>ÉMISSIONS PHARES</h2>
+          <p class="section__sub">Six rendez-vous forts qui rythment la semaine sur 4TV.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="show-card">
+          <div class="show-card__thumb g-j">J</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">JOURNAL — 3 ÉDITIONS / JOUR</span>
+            <h3>Le Journal Télévisé</h3>
+            <p>Midi, soir et nuit&nbsp;: l'essentiel de l'actualité béninoise et internationale, en 30 minutes.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-d">D</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">DÉBAT — MARDI &amp; JEUDI 18H</span>
+            <h3>Le Grand Débat</h3>
+            <p>Politique, société, économie&nbsp;: deux heures de discussion avec invités et citoyens.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-e">É</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">ÉCONOMIE — SAMEDI 09H</span>
+            <h3>Grand Angle Économie</h3>
+            <p>Les entreprises qui construisent le Bénin&nbsp;: portraits, chiffres et tendances expliqués.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-c">C</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">CULTURE — VENDREDI 14H</span>
+            <h3>Culture d'Abord</h3>
+            <p>Cinéma, musiques, mode et patrimoine&nbsp;: le magazine des créateurs béninois.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-s">S</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">SPORT — TOUS LES JOURS 16H</span>
+            <h3>100% Sport</h3>
+            <p>Championnat local, sélections nationales et grands rendez-vous internationaux.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-a">A</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">DOCUMENTAIRE — DIMANCHE 20H</span>
+            <h3>Afrique en Grands Formats</h3>
+            <p>Documentaires et grands reportages sur les réalités du continent africain.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Replay -->
+  <section class="section section--dark">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker"><span class="dash"></span><strong>DEMMARRER QUAND VOUS VOULEZ</strong></p>
+          <h2>REVOIR NOS ÉMISSIONS</h2>
+          <p class="section__sub">Les dernières émissions disponibles en replay.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="show-card">
+          <div class="show-card__thumb g-d">D</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">REPLAY · LE GRAND DÉBAT</span>
+            <h3>«&nbsp;Jeunesse et emploi&nbsp;: quelles priorités&nbsp;?&nbsp;»</h3>
+            <p>Table-ronde avec économistes, entrepreneurs et représentants de la jeunesse.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-e">É</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">REPLAY · GRAND ANGLE</span>
+            <h3>«&nbsp;Zones industrielles&nbsp;: les nouveaux bastions&nbsp;»</h3>
+            <p>Enquête sur les parcs industriels et l'industrialisation par la transformation locale.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-c">C</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">REPLAY · CULTURE D'ABORD</span>
+            <h3>«&nbsp;Ganvié, mémoires d'un lac&nbsp;»</h3>
+            <p>Immersion dans la cité lacustre&nbsp;: histoires de familles, pêche et tourisme durable.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand brand--footer" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+              <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+              <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+              <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+              <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+            </svg>
+            <span class="brand__name">4MEDIA GROUPE</span>
+          </a>
+          <p class="footer__tag">Groupe média web fondé au Bénin&nbsp;: info, économie, culture et sport en continu, 24h/24 et 7j/7.</p>
+        </div>
+        <div>
+          <h5>NOS MÉDIAS</h5>
+          <ul>
+            <li><a href="tv.html"><b>4TV</b> — La chaîne d'info en continu</a></li>
+            <li><a href="radio.html"><b>4RADIOFM</b> — Le direct radio 24h/24</a></li>
+            <li><a href="presse.html"><b>4Presse</b> — Le journal numérique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>RUBRIQUES</h5>
+          <ul>
+            <li><a href="presse.html?cat=eco">Économie</a></li>
+            <li><a href="presse.html?cat=ent">Entrepreneuriat</a></li>
+            <li><a href="presse.html?cat=cul">Culture</a></li>
+            <li><a href="presse.html?cat=spo">Sport</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>GROUPE</h5>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#">Se connecter</a></li>
+            <li><a href="radio.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 4MEDIA GROUPE — Tous droits réservés.</span>
+        <span>DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

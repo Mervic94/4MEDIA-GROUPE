@@ -1,0 +1,396 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>4RADIOFM en direct — 4MEDIA GROUPE</title>
+  <meta name="description" content="4RADIOFM, la radio de 4MEDIA GROUPE : direct 24h/24, émissions d'actualité, musique béninoise, podcasts et replay. Écoutez Cotonou où que vous soyez.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='8' fill='%23e11d2e'/%3E%3Ctext x='20' y='28' font-family='Arial' font-size='22' font-weight='900' fill='%23ffffff' text-anchor='middle'%3E4%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="radio">
+
+  <!-- Barre supérieure -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__slogan">DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      <div class="topbar__right">
+        <div class="lang" role="group" aria-label="Choix de la langue">
+          <button type="button" class="active">FR</button>
+          <button type="button">EN</button>
+        </div>
+        <a href="#" class="btn-connect">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21c0-4 3.6-6 8-6s8 2 8 6"/></svg>
+          SE CONNECTER
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- En-tête -->
+  <header class="header">
+    <div class="container header__inner">
+      <a class="brand" href="index.html">
+        <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+          <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+          <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+          <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+          <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+        </svg>
+        <span class="brand__name">4MEDIA GROUPE</span>
+      </a>
+      <div class="header__right">
+        <span class="live-count" title="Spectateurs en direct">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+          18
+        </span>
+        <a href="tv.html" class="live-badge"><span class="dot"></span>DIRECT</a>
+        <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav">
+    <div class="container">
+      <ul>
+        <li><a href="index.html">ACCUEIL</a></li>
+        <li><a href="tv.html">4TV</a></li>
+        <li><a href="radio.html" class="active">4RADIOFM</a></li>
+        <li><a href="presse.html">4PRESSE</a></li>
+        <li><a href="presse.html?cat=eco">ÉCONOMIE</a></li>
+        <li><a href="presse.html?cat=cul">CULTURE</a></li>
+        <li><a href="presse.html?cat=spo">SPORT</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- Bandeau FLASH INFO -->
+  <div class="ticker">
+    <span class="ticker__label">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M13 2 4 14h6l-1 8 9-12h-6l1-8z"/></svg>
+      FLASH INFO
+    </span>
+    <div class="ticker__track">
+      <div class="ticker__items">
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+        <span>Bénin : renforcer la vigilance contre l'écoulement des produits avariés — Fraternité (National · Bénin)</span>
+        <span>Le port de Cotonou accélère sa modernisation pour capter les flux régionaux — 4Presse Économie</span>
+        <span>Start-ups : la scène tech béninoise attire de nouveaux investisseurs — 4Presse Entrepreneuriat</span>
+        <span>Ganvié, la cité lacustre, veut capter le tourisme culturel de l'Afrique de l'Ouest — 4Presse Culture</span>
+        <span>Football : les Guépards entament un nouveau cycle de préparation — 4Presse Sport</span>
+      </div>
+    </div>
+    <span class="ticker__meta"><span id="clock">--:--:--</span>&nbsp;·&nbsp;<span id="date">—</span>&nbsp;·&nbsp;29&nbsp;°C</span>
+  </div>
+
+  <!-- Héros de page -->
+  <section class="page-hero">
+    <div class="container">
+      <div>
+        <p class="kicker"><span class="dash"></span><strong>RADIO</strong> · LE DIRECT 24H/24</p>
+        <h1>4RADIOFM — <span class="red">LA RADIO QUI VOUS PARLE</span></h1>
+        <p>Actualité, débats, services et musiques&nbsp;: la voix de Cotonou vous accompagne toute la journée, où que vous soyez dans le monde.</p>
+      </div>
+      <div class="chan-chip">4RADIOFM</div>
+    </div>
+  </section>
+
+  <!-- Lecteur -->
+  <section class="section">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>EN CE MOMENT SUR L'ANTENNE</strong></p>
+          <h2>ÉCOUTER LE DIRECT</h2>
+          <p class="section__sub">Un seul clic et vous êtes en ondes avec nous.</p>
+        </div>
+        <a class="btn-outline" href="#grille-radio">GRILLE DES ÉMISSIONS &rarr;</a>
+      </div>
+
+      <div class="radio-card">
+        <button type="button" class="play-btn" id="radioPlay" aria-label="Lecture du direct">
+          <svg class="icon-play" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+          <svg class="icon-pause" viewBox="0 0 24 24" fill="currentColor"><path d="M6 5h4v14H6zM14 5h4v14h-4z"/></svg>
+        </button>
+        <div class="radio-info">
+          <span class="badge"><span class="dot"></span>&nbsp;EN DIRECT</span>
+          <h3>4RADIOFM — Cotonou, Bénin</h3>
+          <p id="radioShow">Émission en cours : chargement…</p>
+          <div class="eq eq--stopped" id="radioEq" aria-hidden="true">
+            <span></span><span></span><span></span><span></span><span></span><span></span><span></span>
+          </div>
+        </div>
+        <div class="radio-side">
+          <span class="radio-listeners">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12z"/><circle cx="12" cy="12" r="3"/></svg>
+            <span id="radioListeners">— auditeurs</span>
+          </span>
+          <div class="volume">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5 6 9H2v6h4l5 4V5z"/><path d="M15.5 8.5a5 5 0 0 1 0 7"/></svg>
+            <input type="range" id="radioVol" min="0" max="100" value="80" aria-label="Volume">
+          </div>
+          <span class="radio-tz">HEURE DE COTONOU — <span id="radioClock">--:--:--</span></span>
+        </div>
+      </div>
+      <p class="player__note">Astuce&nbsp;: le lecteur prend en charge les flux MP3, AAC et Icecast. Le direct audio sera actif dès la configuration du flux dans les réglages du site.</p>
+    </div>
+  </section>
+
+  <!-- Comment nous écouter -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>PARTOUT, TOUJOURS</strong></p>
+          <h2>COMMENT NOUS ÉCOUTER</h2>
+          <p class="section__sub">Trois façons de rejoindre l'antenne de 4RADIOFM.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="show-card">
+          <div class="show-card__thumb g-j thumb-sm">WEB</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">1 — SUR CE SITE</span>
+            <h3>Écoute en ligne 24h/24</h3>
+            <p>Le lecteur en haut de cette page diffuse le direct partout dans le monde, sans installation.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-a thumb-sm">MOB</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">2 — SUR MOBILE</span>
+            <h3>Depuis votre téléphone</h3>
+            <p>Ouvrez le site dans votre navigateur mobile&nbsp;: le lecteur s'adapte à tous les écrans.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-d thumb-sm">STU</div>
+          <div class="show-card__body">
+            <span class="show-card__meta">3 — AU STUDIO</span>
+            <h3>Vos émissions depuis Cotonou</h3>
+            <p>Invités, chroniqueurs et partenaires sont accueillis dans nos studios au Bénin.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Grille des émissions -->
+  <section class="section" id="grille-radio">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>AUJOURD'HUI</strong></p>
+          <h2>GRILLE DES ÉMISSIONS</h2>
+          <p class="section__sub">Programmes du jour — heure de Cotonou, mise à jour automatique.</p>
+        </div>
+      </div>
+      <div class="schedule">
+        <div class="sched-row" data-start="05:00" data-end="07:00">
+          <span class="sched-time">05:00 – 07:00</span>
+          <div class="sched-name"><b>L'Aube Béninoise</b><span>Café info&nbsp;: titres du jour, pensée du matin et ambiance douce pour bien démarrer.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="07:00" data-end="10:00">
+          <span class="sched-time">07:00 – 10:00</span>
+          <div class="sched-name"><b>Radio Matin</b><span>Le grand rendez-vous du matin&nbsp;: invités, actualité, services et jeux d'antenne.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="10:00" data-end="12:00">
+          <span class="sched-time">10:00 – 12:00</span>
+          <div class="sched-name"><b>Santé &amp; Bien-être</b><span>Conseils pratiques, prévention et réponses aux questions des auditeurs.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="12:00" data-end="14:00">
+          <span class="sched-time">12:00 – 14:00</span>
+          <div class="sched-name"><b>Pause Musique</b><span>Le meilleur des musiques béninoises et africaines pour la pause déjeuner.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="14:00" data-end="16:00">
+          <span class="sched-time">14:00 – 16:00</span>
+          <div class="sched-name"><b>Entrepreneuriat FM</b><span>Créateurs d'entreprise, astuces business et tendances du marché.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="16:00" data-end="18:00">
+          <span class="sched-time">16:00 – 18:00</span>
+          <div class="sched-name"><b>Drive Time — Le Retour</b><span>Musique énergique, résumé de l'actualité et ambiance du retour à la maison.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="18:00" data-end="20:00">
+          <span class="sched-time">18:00 – 20:00</span>
+          <div class="sched-name"><b>Le Débat du Soir</b><span>Sujet du jour, plateau d'invités et opinions des auditeurs en direct.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="20:00" data-end="23:00">
+          <span class="sched-time">20:00 – 23:00</span>
+          <div class="sched-name"><b>Soirée Afro Beats</b><span>La sélection nocturne&nbsp;: hits du moment, classiques et découvertes.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+        <div class="sched-row" data-start="23:00" data-end="05:00">
+          <span class="sched-time">23:00 – 05:00</span>
+          <div class="sched-name"><b>Nuit Calme</b><span>Ambiance apaisée et rediffusions jusqu'à l'aube.</span></div>
+          <span class="sched-state">À VENIR</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Podcasts & replay -->
+  <section class="section section--soft">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>À LA CARTE</strong></p>
+          <h2>PODCASTS &amp; REPLAY</h2>
+          <p class="section__sub">Écoutez nos émissions quand vous voulez.</p>
+        </div>
+      </div>
+      <div class="grid-3">
+        <div class="show-card">
+          <div class="show-card__thumb g-e pod-thumb">É
+            <button type="button" class="pbtn" data-pod="Café Éco du jour" aria-label="Écouter le podcast">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+          <div class="show-card__body">
+            <span class="show-card__meta">PODCAST · 12 MIN</span>
+            <h3>Café Éco du jour</h3>
+            <p>Le résumé économique du matin en quelques minutes&nbsp;: prix, marchés et décisions clés.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-a pod-thumb">I
+            <button type="button" class="pbtn" data-pod="Interview Entrepreneurs" aria-label="Écouter le podcast">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+          <div class="show-card__body">
+            <span class="show-card__meta">PODCAST · 25 MIN</span>
+            <h3>Interview Entrepreneurs</h3>
+            <p>Un entrepreneur béninois raconte son parcours&nbsp;: débuts, échecs et réussites.</p>
+          </div>
+        </div>
+        <div class="show-card">
+          <div class="show-card__thumb g-d pod-thumb">D
+            <button type="button" class="pbtn" data-pod="Le Débat du soir" aria-label="Écouter le podcast">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M8 5v14l11-7z"/></svg>
+            </button>
+          </div>
+          <div class="show-card__body">
+            <span class="show-card__meta">REPLAY · 1 H 40</span>
+            <h3>Le Débat du soir</h3>
+            <p>Rediffusion intégrale de la dernière discussion d'antenne avec nos invités.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Participer à l'antenne -->
+  <section class="section" id="contact">
+    <div class="container">
+      <div class="section__head">
+        <div>
+          <p class="kicker kicker--dark"><span class="dash"></span><strong>VOTRE VOIX COMPTE</strong></p>
+          <h2>PARTICIPER À L'ANTENNE</h2>
+          <p class="section__sub">Témoignages, questions, dédicaces ou partenariats&nbsp;: écrivez-nous.</p>
+        </div>
+      </div>
+      <div class="form-card">
+        <form class="form-grid" data-demo="Merci ! Votre message a bien été transmis à la rédaction de 4RADIOFM. Nous revenons vers vous sous 48 h.">
+          <div class="field">
+            <label for="cName">VOTRE NOM</label>
+            <input type="text" id="cName" name="nom" placeholder="Ex. : Aïcha K." required>
+          </div>
+          <div class="field">
+            <label for="cCity">VILLE / PAYS</label>
+            <input type="text" id="cCity" name="ville" placeholder="Ex. : Cotonou, Bénin">
+          </div>
+          <div class="field full">
+            <label for="cSubject">SUJET</label>
+            <select id="cSubject" name="sujet">
+              <option>Participer au direct (témoignage / question)</option>
+              <option>Dédicace ou salutations à l'antenne</option>
+              <option>Devenir annonceur / partenariat</option>
+              <option>Proposer une émission</option>
+              <option>Autre</option>
+            </select>
+          </div>
+          <div class="field full">
+            <label for="cMsg">VOTRE MESSAGE</label>
+            <textarea id="cMsg" name="message" placeholder="Écrivez votre message à la rédaction…" required></textarea>
+          </div>
+          <div class="form-actions full">
+            <button type="submit" class="btn btn--red">
+              <svg viewBox="0 0 24 24" fill="currentColor"><path d="M2 21 23 12 2 3v7l15 2-15 2z"/></svg>
+              ENVOYER À LA RÉDACTION
+            </button>
+            <span class="form-note">Réponse sous 48&nbsp;h ouvrées.</span>
+          </div>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- Pied de page -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand brand--footer" href="index.html">
+            <svg class="brand__mark" viewBox="0 0 44 44" aria-hidden="true">
+              <rect width="44" height="44" rx="9" fill="#e11d2e"/>
+              <text x="22" y="30" font-family="Arial, sans-serif" font-size="24" font-weight="900" fill="#ffffff" text-anchor="middle">4</text>
+              <circle cx="10" cy="38" r="3.5" fill="#16a765"/>
+              <circle cx="19" cy="38" r="3.5" fill="#f5a623"/>
+            </svg>
+            <span class="brand__name">4MEDIA GROUPE</span>
+          </a>
+          <p class="footer__tag">Groupe média web fondé au Bénin&nbsp;: info, économie, culture et sport en continu, 24h/24 et 7j/7.</p>
+        </div>
+        <div>
+          <h5>NOS MÉDIAS</h5>
+          <ul>
+            <li><a href="tv.html"><b>4TV</b> — La chaîne d'info en continu</a></li>
+            <li><a href="radio.html"><b>4RADIOFM</b> — Le direct radio 24h/24</a></li>
+            <li><a href="presse.html"><b>4Presse</b> — Le journal numérique</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>RUBRIQUES</h5>
+          <ul>
+            <li><a href="presse.html?cat=eco">Économie</a></li>
+            <li><a href="presse.html?cat=ent">Entrepreneuriat</a></li>
+            <li><a href="presse.html?cat=cul">Culture</a></li>
+            <li><a href="presse.html?cat=spo">Sport</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>GROUPE</h5>
+          <ul>
+            <li><a href="index.html">Accueil</a></li>
+            <li><a href="#">Se connecter</a></li>
+            <li><a href="radio.html#contact">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© 2026 4MEDIA GROUPE — Tous droits réservés.</span>
+        <span>DU BÉNIN VERS L'AFRIQUE, VERS LE MONDE</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
