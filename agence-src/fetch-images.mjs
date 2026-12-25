@@ -14,10 +14,10 @@ const dir = join(root, 'src', 'assets', 'images');
 mkdirSync(dir, { recursive: true });
 
 const IMAGES = [
-  { file: 'hero.webp',      viewer: 'https://tmpfiles.org/wgAIPkkAPv8q/hero.webp',      sha256: '078b996e39c445ef5888c1e2fe4428593a1f73ef70c9d5b616cbe9078e06f932' },
-  { file: 'cinema.webp',    viewer: 'https://tmpfiles.org/wJA5PxkAqgZa/cinema.webp',    sha256: '2f4424c85152300c2a34f378d6ad34728f7bf0f5c6d8800cd730929f2bacdced' },
-  { file: 'brand.webp',     viewer: 'https://tmpfiles.org/wrASPokpqSLY/brand.webp',     sha256: '6885dddae0aebbe2e6fc498515792b7afb9342e5f8f292d050b31199354ae78c' },
-  { file: 'broadcast.webp', viewer: 'https://tmpfiles.org/woAoPwkeqR01/broadcast.webp', sha256: '81edc5cbefc08c637c982cbaf06873d664fc51cfe92bc73c63d0c0861d7a5265' },
+  { file: 'hero.webp',      viewer: 'https://tmpfiles.org/wbAgPXmJlmET/hero.webp',      sha256: '078b996e39c445ef5888c1e2fe4428593a1f73ef70c9d5b616cbe9078e06f932' },
+  { file: 'cinema.webp',    viewer: 'https://tmpfiles.org/wOA7PvmJgpgD/cinema.webp',    sha256: '2f4424c85152300c2a34f378d6ad34728f7bf0f5c6d8800cd730929f2bacdced' },
+  { file: 'brand.webp',     viewer: 'https://tmpfiles.org/wpANPymFgkVH/brand.webp',     sha256: '6885dddae0aebbe2e6fc498515792b7afb9342e5f8f292d050b31199354ae78c' },
+  { file: 'broadcast.webp', viewer: 'https://tmpfiles.org/wfASPAmigB0T/broadcast.webp', sha256: '81edc5cbefc08c637c982cbaf06873d664fc51cfe92bc73c63d0c0861d7a5265' },
 ];
 
 const sha = (buf) => createHash('sha256').update(buf).digest('hex');
